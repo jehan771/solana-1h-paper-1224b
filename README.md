@@ -1,0 +1,5 @@
+[![Competition](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333) [![Rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/jehan771/solana-1h-paper-1224b/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333) [![Reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/jehan771/solana-1h-paper-1224b/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+
+# Solana 1H Bar Paper — Reversal Rotation
+
+A deterministic bars-replay/v1 bot that starts from a diversified basket on the first bar, then rotates every 8 bars into the top-5 oversold symbols by a volatility-adjusted multi-horizon reversal score (3/6/12/24h returns and deviation from the 24-bar SMA, sign-flipped), with gross exposure scaled by how oversold the picks are, a 24% per-position cap, hysteresis to limit fee/impact churn, and a hard exit when a position rolls over from its peak while overheated. Lookbacks adapt to the available history, so it is active from the first bar of the 72-bar window.
